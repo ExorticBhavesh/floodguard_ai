@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">FloodGuardAI</string>
+    <string name="title_activity_main">FloodGuardAI</string>
+    <string name="package_name">com.FloodGuardAI.com</string>
+    <string name="custom_url_scheme">com.FloodGuardAI.com</string>
+</resources>
